@@ -1,0 +1,4 @@
+vpc_cidr = "10.20.0.0/16"
+subnet_cidr = "10.20.1.0/24"
+availability_zone = "eu-north-1a"
+environment = "prod"

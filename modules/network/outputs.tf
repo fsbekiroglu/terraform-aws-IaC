@@ -1,0 +1,7 @@
+output "vpc_id" {
+  value = aws_vpc.web.id
+}
+output "subnet_id" {
+  value      = aws_subnet.public.id
+  depends_on = [aws_route_table_association.rt_association]
+}

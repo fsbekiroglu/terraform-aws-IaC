@@ -1,0 +1,57 @@
+
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform plan files
+*.tfplan
+*.plan
+tfplan
+tfplan.*
+
+# Private backend configuration
+**/backend.tf
+*.tfbackend
+
+# Sensitive variable files
+*.auto.tfvars
+*.auto.tfvars.json
+*.tfvars.json
+*.secret.tfvars
+*.local.tfvars
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Credentials and secrets
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+credentials.json
+
+# macOS system files
+.DS_Store
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
